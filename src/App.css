@@ -1,0 +1,164 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #4A148C, #6C2BD9, #E91E63);
+  min-height: 100vh;
+  color: white;
+}
+
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+  position: relative;
+}
+
+
+.logout {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: white;
+  color: #6C2BD9;
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.logout:hover {
+  background: #f3e8ff;
+}
+
+
+h1 {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  padding: 20px;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  color: black;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+
+th {
+  background: #6C2BD9;
+  color: white;
+  padding: 12px;
+}
+
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+
+tr:hover {
+  background: #f3e8ff;
+}
+
+
+.action-btn {
+  background: #6C2BD9;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background: #4A148C;
+}
+
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.pagination button {
+  background: white;
+  color: #6C2BD9;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pagination button:hover {
+  background: #f3e8ff;
+}
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.login-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 20px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+.login-card h2 {
+  margin-bottom: 10px;
+}
+
+
+.login-card input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+
+.login-card button {
+  background: linear-gradient(90deg, #6C2BD9, #E91E63);
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
